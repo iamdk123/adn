@@ -1,0 +1,48 @@
+{
+  "name": "mindcalm",
+  "version": "1.0.0",
+  "description": "Aplikasi manajemen anxiety yang komprehensif dan profesional untuk membantu pengidap anxiety",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=8000",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "anxiety",
+    "mental-health",
+    "breathing-exercise",
+    "mood-tracker",
+    "journal",
+    "coping-strategies",
+    "mindfulness",
+    "relaxation",
+    "wellness",
+    "indonesia"
+  ],
+  "author": {
+    "name": "MindCalm Team",
+    "email": "support@mindcalm.app"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mindcalm/mindcalm-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mindcalm/mindcalm-app/issues"
+  },
+  "homepage": "https://mindcalm.app",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
